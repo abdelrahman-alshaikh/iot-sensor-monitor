@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.venv/
+output/sensors.db
+STUDY_GUIDE_AR.md
+*.zip
